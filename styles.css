@@ -171,3 +171,38 @@ main .color-list .color button:hover {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     z-index: 100;
 }
+
+main .color-list .color .add-color,
+main .color-list .color .delete-color,
+main .color-list .color .padlock {
+    width: 36px;
+    height: 36px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 20px;
+}
+
+main .color-list .color .add-color {
+    background-image: url("assets/add.png");
+}
+
+main .color-list .color .delete-color {
+    background-image: url("assets/delete.png");
+}
+
+main .color-list .color .padlock.unlocked {
+    background-image: url("assets/unlocked.png");
+}
+
+main .color-list .color .padlock.locked {
+    background-image: url("assets/locked.png");
+}
+
+main .color-list .color .invert {
+    filter: invert(1);
+}
+
+main .color-list.max-colors .add-color {
+    display: none;
+}
+
