@@ -5,6 +5,7 @@ const defaultNumColors = 5
 const minColors = 1
 const maxColors = 9
 let colorPalette = []
+let copyTimeout
 
 createColorPalette(defaultNumColors)
 
@@ -32,6 +33,11 @@ function copyToClipboard(text) {
                 <p>Color copiado exitosamente! (${text})</p>
             </div>
         `
+
+        clearTimeout(copyTimeout)
+        copyTimeout = setTimeout(() => {
+            copyContainer.innerHTML = ''
+        }, 2000)
     }
 }
 
