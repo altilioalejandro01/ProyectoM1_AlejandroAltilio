@@ -35,6 +35,14 @@ main {
     flex: 1;
     min-height: 0;
 }
+main .color-form {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 22px;
+}
+
 main .color-form form {
     display: flex;
     align-items: center;
