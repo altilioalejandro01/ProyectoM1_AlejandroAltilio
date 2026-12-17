@@ -96,3 +96,50 @@ main .color-list .color {
     padding-bottom: 65px;
     background-color: teal;
 }
+
+main .color-list .color .color-codes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+main .color-list .color .code-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .color-list .color .code-label {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: inherit;
+    opacity: .7;
+}
+
+main .color-list .color .color-hex-code {
+    font-size: xx-large;
+    letter-spacing: 1px;
+    color: inherit;
+}
+
+main .color-list .color .color-hsl-code {
+    color: inherit;
+
+}
+
+main .color-list .color .color-options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main .color-list .color button {
+    border-radius: 7px;
+    padding: 7px;
+    background-color: transparent;
+}
+
+main .color-list .color button:hover {
+    background-color: rgba(0 0 0 /.1);
+}

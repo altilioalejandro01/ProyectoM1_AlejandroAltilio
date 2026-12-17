@@ -17,7 +17,7 @@
         </a>
     </header>
     <main>
-         <section class="color-form">
+        <section class="color-form">
     <form id="form-generator">
         <label for="color-count" class="count-label">Colores:</label>
         <select id="color-count" name="color-count">
@@ -35,10 +35,33 @@
     </form>
     <p class="slogan">Genera y combina tus paletas de colores</p>
     <button id="share" class="share">Compartir</button>
-    </section>
+</section>
         <section class="color-list">
         </section>
     </main>
-    
+    <div id="copy"></div>
+    <template id="color-template">
+        <div class="color">
+            <div class="color-options">
+                <div class="add-color-container">
+                    <button class="add-color"></button>
+                </div>
+                <button class="delete-color"></button>
+                <button class="padlock unlocked">
+                </button>
+            </div>
+            <section class="color-codes">
+    <div class="code-group">
+        <span class="code-label">HEX</span>
+        <button class="color-hex-code">FFFFFF</button>
+    </div>
+    <div class="code-group">
+        <span class="code-label">HSL</span>
+        <button class="color-hsl-code">0, 0%, 100%</button>
+    </div>
+</section>
+        </div>
+    </template>
 </body>
+
 </html>
