@@ -35,3 +35,56 @@ main {
     flex: 1;
     min-height: 0;
 }
+main .color-form form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+main .color-form .count-label {
+    font-size: 14px;
+    color: #2C3C2A;
+}
+
+main .color-form select {
+    border: none;
+    border-radius: 7px;
+    padding: 7px;
+    background-color: #EFEFEF;
+    cursor: pointer;
+}
+
+main .color-form button {
+    border-radius: 7px;
+    padding: 7px;
+}
+
+main .color-form .slogan {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 16px;
+    font-weight: 500;
+    color: #2C3C2A;
+    white-space: nowrap;
+}
+
+main .color-list {
+    position: relative;
+    display: flex;
+    flex: 1;
+    min-height: 0;
+}
+
+main .color-list .color {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    gap: 45px;
+    height: 100%;
+    width: 100%;
+    padding-bottom: 65px;
+    background-color: teal;
+}
