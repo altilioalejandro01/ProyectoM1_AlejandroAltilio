@@ -39,11 +39,6 @@ function createRandomColor(sAux, lAux) {
     return { h, s, l }
 }
 
-function update(colorHSL, colorNode) {
-    const { h, s, l } = colorHSL
-    colorNode.style.backgroundColor = `hsl(${h}deg ${s}% ${l}%)`
-}
-
 function hslToRgb(h, s, l) {
     s /= 100
     l /= 100
@@ -60,19 +55,18 @@ function rgbToHex(rgbArr) {
     }
     return componentToHex(rgbArr[0]) + componentToHex(rgbArr[1]) + componentToHex(rgbArr[2])
 }
+
 function update(colorHSL, colorNode) {
     const { h, s, l } = colorHSL
-    const rgbColor = hslToRgb(h, s, l) // 1. Convierte HSL a RGB
-    const hexColor = rgbToHex(rgbColor).toUpperCase() // 2. Convierte RGB a HEX en mayúsculas
+    const rgbColor = hslToRgb(h, s, l)
+    const hexColor = rgbToHex(rgbColor).toUpperCase()
 
-    // 3. Pinta el fondo
     colorNode.style.backgroundColor = `hsl(${h}deg ${s}% ${l}%)`
 
-    // 4. Inserta los textos dentro de la tarjeta
     colorNode.innerHTML = `
         <div class="color-codes">
-            <span class="color-hex-code">#${hexColor}</span>
-            <span class="color-hsl-code">${h}, ${s}%, ${l}%</span>
+            <p><strong class="code-title">HEX:</strong> <span class="color-hex-code">#${hexColor}</span></p>
+            <p><strong class="code-title">HSL:</strong> <span class="color-hsl-code">${h}, ${s}%, ${l}%</span></p>
         </div>
     `
 }
