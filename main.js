@@ -14,6 +14,27 @@ formGenerator.addEventListener('submit', event => {
     createColorPalette(numColors)
 })
 
+colorList.addEventListener('click', event => {
+    const target = event.target
+
+    if (target.classList.contains('color-hex-code') || target.classList.contains('color-hsl-code')) {
+        copyToClipboard(target.textContent)
+    }
+})
+
+function copyToClipboard(text) {
+    navigator.clipboard.writeText(text)
+
+    const copyContainer = document.querySelector('#copy')
+    if (copyContainer) {
+        copyContainer.innerHTML = `
+            <div class="copy-container">
+                <p>Color copiado exitosamente! (${text})</p>
+            </div>
+        `
+    }
+}
+
 function createColorPalette(numColors) {
     colorPalette = []
     colorList.innerHTML = ''
@@ -65,9 +86,14 @@ function update(colorHSL, colorNode) {
 
     colorNode.innerHTML = `
         <div class="color-codes">
-            <p><strong class="code-title">HEX:</strong> <span class="color-hex-code">#${hexColor}</span></p>
-            <p><strong class="code-title">HSL:</strong> <span class="color-hsl-code">${h}, ${s}%, ${l}%</span></p>
+            <div class="code-group">
+                <span class="code-label">HEX</span>
+                <span class="color-hex-code">#${hexColor}</span>
+            </div>
+            <div class="code-group">
+                <span class="code-label">HSL</span>
+                <span class="color-hsl-code">${h}, ${s}%, ${l}%</span>
+            </div>
         </div>
     `
 }
-

@@ -29,12 +29,14 @@ body header {
 body header a img {
     height: 80px;
 }
+
 main {
     display: flex;
     flex-direction: column;
     flex: 1;
     min-height: 0;
 }
+
 main .color-form {
     position: relative;
     display: flex;
@@ -121,11 +123,23 @@ main .color-list .color .color-hex-code {
     font-size: xx-large;
     letter-spacing: 1px;
     color: inherit;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 7px;
+    transition: background-color 0.2s ease;
 }
 
 main .color-list .color .color-hsl-code {
     color: inherit;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 7px;
+    transition: background-color 0.2s ease;
+}
 
+main .color-list .color .color-hex-code:hover,
+main .color-list .color .color-hsl-code:hover {
+    background-color: rgba(0, 0, 0, 0.1);
 }
 
 main .color-list .color .color-options {
@@ -142,4 +156,18 @@ main .color-list .color button {
 
 main .color-list .color button:hover {
     background-color: rgba(0 0 0 /.1);
+}
+
+.copy-container {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0F1612;
+    color: #EAF2EF;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 100;
 }
